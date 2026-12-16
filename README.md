@@ -8,17 +8,18 @@
 <a href="https://github.com/souma888?tab=repositories"><img src="assets/charcoal-contact-github.svg" width="22%" alt="Public repositories" /></a>
 </p>
 <br />
-<img src="assets/charcoal-about.svg" width="100%" alt="Student at IIT Mandi working on software, AI/ML, and computer vision. Recent projects include media discovery, terrain reconstruction, and interactive engineering labs." />
-<img src="assets/charcoal-work-heading.svg" width="100%" alt="01 — Selected work. Five public repositories." />
+<img src="assets/charcoal-about-current.svg" width="100%" alt="Student at IIT Mandi working on software, AI/ML, and computer vision. Recent projects include media discovery, landslide analysis, and interactive web tools." />
+<img src="assets/charcoal-work-current-heading.svg" width="100%" alt="01 — Selected work. Five selected projects." />
 <p align="center">
-<a href="https://github.com/souma888/Tastera"><img src="assets/charcoal-project-tastera.svg" width="49%" alt="Tastera — Cross-media discovery, taste maps, personal libraries. Open repository." /></a>
-<a href="https://github.com/souma888/Vectora"><img src="assets/charcoal-project-vectora.svg" width="49%" alt="Vectora — Interactive linear algebra and scientific computing. Open repository." /></a>
+<a href="https://soumadip-tastera.vercel.app/"><img src="assets/charcoal-project-tastera-current.svg" width="49%" alt="Tastera — Sourced cross-media connections, semantic search, recommendations, and collections. Open live app." /></a>
+<a href="https://soumadip-vectora.vercel.app/"><img src="assets/charcoal-project-vectora.svg" width="49%" alt="Vectora — Interactive linear algebra and scientific computing. Open live site." /></a>
 <br /><br />
-<a href="https://github.com/souma888/TerraSight"><img src="assets/charcoal-project-terrasight.svg" width="49%" alt="TerraSight — Terrain capture, image checks, local reconstruction. In development. Open repository." /></a>
-<a href="https://github.com/souma888/Nexora"><img src="assets/charcoal-project-nexora.svg" width="49%" alt="Nexora — Interactive engineering labs for mechanics, circuits, electronics, and signals. In development. Open repository." /></a>
+<a href="https://slopelenss.vercel.app/"><img src="assets/charcoal-project-slopelens.svg" width="49%" alt="SlopeLens — Guided landslide photography, classification, and connected local analysis. Open field demo." /></a>
+<a href="https://nexora-seven-lac.vercel.app/"><img src="assets/charcoal-project-nexora.svg" width="49%" alt="Nexora — Interactive engineering labs for mechanics, circuits, electronics, and signals. In development. Open live site." /></a>
 <br /><br />
-<a href="https://github.com/souma888/Reparo"><img src="assets/charcoal-project-reparo.svg" width="99%" alt="Reparo — Planned appliance troubleshooting. Concept and architecture only; no implemented diagnostic app yet. Open repository." /></a>
+<a href="https://soumadip-weblearn.vercel.app/"><img src="assets/charcoal-project-weblearn.svg" width="99%" alt="WebLearn — An interactive HTML handbook with 19 lessons, native labs, search, and local notes. Open learning site." /></a>
 </p>
+<p align="center"><sub><a href="https://github.com/souma888/Tastera_">Tastera source code ↗</a></sub></p>
 <img src="assets/charcoal-stack-heading.svg" width="100%" alt="02 — The toolbox" />
 <p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,ts,js,react,vite,fastapi,postgres,git,github&amp;theme=dark&amp;perline=10" alt="Python, C++, TypeScript, JavaScript, React, Vite, FastAPI, PostgreSQL, Git, GitHub" /></p>
 <p align="center"><sub><b>UNDER THE HOOD</b> &nbsp; NumPy · OpenCV · COLMAP · Three.js · Jupyter</sub></p>

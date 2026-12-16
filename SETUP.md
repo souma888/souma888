@@ -1,6 +1,6 @@
 # Profile maintenance
 
-The root README appears on the GitHub profile. All project links point to public repositories; personal website links are intentionally omitted.
+The root README appears on the GitHub profile. Project cards link to public live sites. Tastera also links to its public source repository. Private source repositories and personal portfolio links are intentionally omitted.
 
 - `assets/banner-balanced.png`: generated static raster banner. No SVG, animation, or external image service.
 - `scripts/design_assets.py`: regenerate the five project cards, section titles, about panel, and contact footer. The generated PNG banner is maintained separately.
